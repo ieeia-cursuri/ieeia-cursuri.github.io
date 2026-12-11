@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cursuri IEEIA – proiecte practice, pas cu pas</title>
+  <meta name="description" content="Cursurile și proiectele de laborator IEEIA: baze de date, aplicații web și desktop, construite pas cu pas, cu lecții online, cod pe etape și teste.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap">
+      <p class="eyebrow">Cursuri IEEIA</p>
+      <h1>Proiecte practice, construite pas cu pas</h1>
+      <p class="lead">Baze de date, aplicații web și aplicații desktop. Fiecare curs are lecții online, codul fiecărei etape, documentul Word și teste automate.</p>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="steps" aria-labelledby="cum">
+      <h2 id="cum">Cum lucrezi cu un curs</h2>
+      <ol>
+        <li><strong>Citește online.</strong> Alege cursul și deschide site-ul lui: meniu cu lecțiile, căutare, teorie și practică puse în paralel.</li>
+        <li><strong>Ia codul etapei.</strong> Fiecare lecție este o etapă (<code>etapa-00</code>, <code>etapa-01</code>, …). Butonul <em>Codul etapei</em> îți dă proiectul exact cum arată la sfârșitul ei.</li>
+        <li><strong>Rulează și testează.</strong> Pașii de instalare și comenzile de test sunt în lecție și în README-ul proiectului.</li>
+        <li><strong>Lucrează singur.</strong> Pornești de la o etapă, rezolvi etapa următoare, apoi compari cu soluția și verifici cu testele ei.</li>
+      </ol>
+    </section>
+
+    <section class="family" style="--accent: var(--indigo)" aria-labelledby="f-estudent">
+      <div class="family-head">
+        <h2 id="f-estudent">eStudent</h2>
+        <p>Gestiunea studenților și a notelor unei facultăți</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <p class="kind">Suport de curs · Baze de date</p>
+          <h3>Baze de date și limbajul SQL</h3>
+          <p>Baza de date a unei facultăți (studenți, grupe, discipline, note), de la proiectare la PL/pgSQL, indecși, securitate și JSON, folosită la final din Node.js cu Prisma. Fiecare capitol are exerciții rezolvate.</p>
+          <ul class="tags"><li>PostgreSQL 18</li><li>SQL</li><li>PL/pgSQL</li><li>Docker</li><li>Prisma</li></ul>
+          <p class="meta">23 de etape · Cuvânt înainte, 21 de capitole și recapitularea</p>
+          <div class="actions">
+            <a class="btn primary" href="https://ieeia-cursuri.github.io/eStudent-DataBase-curs/">Citește online</a>
+            <a class="btn" href="https://github.com/ieeia-cursuri/eStudent-DataBase-curs/releases">Etape și Word</a>
+            <a class="btn" href="https://github.com/ieeia-cursuri/eStudent-DataBase-curs">Codul pe GitHub</a>
+          </div>
+        </article>
+        <article class="card">
+          <p class="kind">Suport de curs · Aplicații web</p>
+          <h3>Aplicația web eStudent</h3>
+          <p>Aplicația web a bazei eStudent: server NestJS, interfață React + Vite, formulare și validare, autentificare și roluri, rapoarte, import și export, livrare cu Docker și teste end-to-end.</p>
+          <ul class="tags"><li>TypeScript</li><li>NestJS</li><li>Prisma</li><li>React + Vite</li><li>Playwright</li></ul>
+          <p class="meta">15 etape · introducerea și 14 capitole</p>
+          <div class="actions">
+            <a class="btn primary" href="https://ieeia-cursuri.github.io/eStudent-Aplicatie-curs/">Citește online</a>
+            <a class="btn" href="https://github.com/ieeia-cursuri/eStudent-Aplicatie-curs/releases">Etape și Word</a>
+            <a class="btn" href="https://github.com/ieeia-cursuri/eStudent-Aplicatie-curs">Codul pe GitHub</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="family" style="--accent: var(--teal)" aria-labelledby="f-hm">
+      <div class="family-head">
+        <h2 id="f-hm">HealthMonitor</h2>
+        <p>Monitorizarea la distanță a pacienților</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <p class="kind">Proiect de laborator · Baze de date</p>
+          <h3>HealthMonitor DB</h3>
+          <p>Baza de date a unui sistem de monitorizare a pacienților: cerințe și model entitate-asociere, normalizare, popularea bazei și un generator de măsurători, interogări, funcții fereastră, PL/pgSQL, performanță și securitate.</p>
+          <ul class="tags"><li>PostgreSQL 18</li><li>SQL</li><li>PL/pgSQL</li><li>Docker</li></ul>
+          <p class="meta">15 etape · introducerea și 14 lucrări</p>
+          <div class="actions">
+            <a class="btn primary" href="https://ieeia-cursuri.github.io/HealthMonitor-DataBase-proiect/">Citește online</a>
+            <a class="btn" href="https://github.com/ieeia-cursuri/HealthMonitor-DataBase-proiect/releases">Etape și Word</a>
+            <a class="btn" href="https://github.com/ieeia-cursuri/HealthMonitor-DataBase-proiect">Codul pe GitHub</a>
+          </div>
+        </article>
+        <article class="card">
+          <p class="kind">Proiect de laborator · Aplicații web</p>
+          <h3>Aplicația web HealthMonitor</h3>
+          <p>Interfața web a bazei HealthMonitor: simulatorul de senzori, API-ul NestJS cu Prisma, autentificarea, fișa pacientului, grafice și alarme, monitorizarea în timp real cu WebSocket și livrarea cu Docker.</p>
+          <ul class="tags"><li>TypeScript</li><li>NestJS</li><li>Prisma</li><li>React</li><li>WebSocket</li><li>Docker</li></ul>
+          <p class="meta">15 etape · introducerea și 14 lucrări</p>
+          <div class="actions">
+            <a class="btn primary" href="https://ieeia-cursuri.github.io/HealthMonitor-Aplicatie-proiect/">Citește online</a>
+            <a class="btn" href="https://github.com/ieeia-cursuri/HealthMonitor-Aplicatie-proiect/releases">Etape și Word</a>
+            <a class="btn" href="https://github.com/ieeia-cursuri/HealthMonitor-Aplicatie-proiect">Codul pe GitHub</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="family" style="--accent: var(--brown)" aria-labelledby="f-elib">
+      <div class="family-head">
+        <h2 id="f-elib">eLibrary</h2>
+        <p>Biblioteca universitară</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <p class="kind">Proiect de laborator · Baze de date</p>
+          <h3>Baze de date și SQL – aplicația BIBLIOTECA</h3>
+          <p>Baza de date a unei biblioteci (cărți, exemplare, cititori, împrumuturi, rezervări, penalități): proiectare, interogări, joncțiuni, subinterogări, tranzacții, vederi, PL/SQL, triggere și pachete. Lucrările au soluții.</p>
+          <ul class="tags"><li>Oracle 21c XE</li><li>SQL</li><li>PL/SQL</li><li>Docker</li></ul>
+          <p class="meta">14 etape · introducerea și 13 lucrări</p>
+          <div class="actions">
+            <a class="btn primary" href="https://ieeia-cursuri.github.io/eLibrary-DataBase-proiect/">Citește online</a>
+            <a class="btn" href="https://github.com/ieeia-cursuri/eLibrary-DataBase-proiect/releases">Etape și Word</a>
+            <a class="btn" href="https://github.com/ieeia-cursuri/eLibrary-DataBase-proiect">Codul pe GitHub</a>
+          </div>
+        </article>
+        <article class="card">
+          <p class="kind">Proiect de laborator · Aplicații desktop</p>
+          <h3>Aplicația desktop eLibrary</h3>
+          <p>Aplicația bibliotecii în Windows Forms, legată de baza Oracle: catalogul, cititorii, împrumuturile și returnările, fișa cititorului, rapoarte cu grafice, programare asincronă, autentificare și livrare.</p>
+          <ul class="tags"><li>C# / .NET 10</li><li>Windows Forms</li><li>Oracle</li><li>ODP.NET</li></ul>
+          <p class="meta">15 etape · introducerea și 14 lucrări</p>
+          <div class="actions">
+            <a class="btn primary" href="https://ieeia-cursuri.github.io/eLibrary-Aplicatie-proiect/">Citește online</a>
+            <a class="btn" href="https://github.com/ieeia-cursuri/eLibrary-Aplicatie-proiect/releases">Etape și Word</a>
+            <a class="btn" href="https://github.com/ieeia-cursuri/eLibrary-Aplicatie-proiect">Codul pe GitHub</a>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap footer">
+    <p>Toate cursurile, codul și istoricul lor: <a href="https://github.com/ieeia-cursuri">github.com/ieeia-cursuri</a></p>
+  </footer>
+</body>
+</html>
